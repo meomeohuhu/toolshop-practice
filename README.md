@@ -21,7 +21,7 @@ Cấu hình URL qua BASE_URL, API_URL và ROUTE_PREFIX trong .env; biến môi t
 - tests/buoi1/test_b1_pom.py: 9 trường hợp kiểm thử B1.1-B1.7, gồm hai chiều sắp xếp giá.
 - B1.8: đếm product-name để đối chiếu số vị trí cần sửa trước và sau POM; không có test bổ sung.
 
-Repo cá nhân: https://github.com/letrungviet2005/toolshop-practice.
+Repo cá nhân: https://github.com/meomeohuhu/toolshop-practice.
 
 Remote `origin` trỏ đến repo cá nhân; `lop` trỏ đến repo lớp.
 Nhánh bài giải của lớp có tại `lop/bai-giai`. Cập nhật riêng bài buổi 1 theo hướng dẫn:
@@ -58,7 +58,7 @@ chạy các bài đã hoàn thành (`tests/buoi1 tests/buoi3`) trên Toolshop Do
 `report-<browser>` gồm `report.html` và trace/screenshot của test lỗi trong
 `test-results/`, giữ 7 ngày. Mở trace đã tải bằng `playwright show-trace <trace.zip>`.
 
-[Các lượt CI](https://github.com/letrungviet2005/toolshop-practice/actions/workflows/ci.yml)
+[Các lượt CI](https://github.com/meomeohuhu/toolshop-practice/actions/workflows/ci.yml)
 ghi trạng thái thực tế của từng nhánh; badge dưới đây theo dõi `main` sau khi merge.
 
-[![CI](https://github.com/letrungviet2005/toolshop-practice/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/letrungviet2005/toolshop-practice/actions/workflows/ci.yml)
+[![CI](https://github.com/meomeohuhu/toolshop-practice/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/meomeohuhu/toolshop-practice/actions/workflows/ci.yml)
